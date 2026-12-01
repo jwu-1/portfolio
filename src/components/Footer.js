@@ -11,8 +11,8 @@ function Footer(props) {
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
-            width="16"
-            height="16"
+            width="32"
+            height="32"
             fill="goldenrod"
             class="bi bi-github"
             viewBox="0 0 16 16"
@@ -32,8 +32,8 @@ function Footer(props) {
             data-name="email-icon"
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 122.88 88.86"
-            width="16"
-            height="16"
+            width="32"
+            height="32"
             fill="goldenrod"
           >
             <title>email</title>
@@ -47,8 +47,8 @@ function Footer(props) {
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
-            width="16"
-            height="16"
+            width="32"
+            height="32"
             fill="goldenrod"
             className="bi bi-linkedin"
             viewBox="0 0 16 16"
